@@ -1,0 +1,7 @@
+# 每日管線實際執行環境（Python 3.11）
+pandas==3.0.3
+numpy==2.4.6
+requests==2.33.0
+finlab==2.0.14
+jsonschema==4.26.0
+python-dotenv==1.2.2

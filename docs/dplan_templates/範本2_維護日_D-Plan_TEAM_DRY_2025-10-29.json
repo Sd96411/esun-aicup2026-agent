@@ -1,0 +1,868 @@
+{
+ "schema_version": "4.3",
+ "doc_type": "D-Plan",
+ "team_id": "TEAM_DRY",
+ "trade_date": "2025-10-29",
+ "sources": [
+  {
+   "source_id": "S1",
+   "authority": "vendor",
+   "name": "FinLab 資料庫：上市櫃個股日收盤價、成交量、市值（源自證交所／櫃買中心）",
+   "url": "https://ai.finlab.tw/database",
+   "content_as_of": "2025-10-28T18:30:00+08:00",
+   "fetched_at": "2025-10-28T19:45:00+08:00"
+  },
+  {
+   "source_id": "S2",
+   "authority": "vendor",
+   "name": "FinLab 資料庫：月營收（源自公開資訊觀測站）",
+   "url": "https://ai.finlab.tw/database",
+   "content_as_of": "2025-10-13T18:00:00+08:00",
+   "fetched_at": "2025-10-28T19:45:00+08:00"
+  },
+  {
+   "source_id": "S3",
+   "authority": "vendor",
+   "name": "FinLab 資料庫：外資持股比率、集保股東人數、融資融券餘額（源自證交所／集保結算所）",
+   "url": "https://ai.finlab.tw/database",
+   "content_as_of": "2025-10-28T18:30:00+08:00",
+   "fetched_at": "2025-10-28T19:45:00+08:00"
+  }
+ ],
+ "observations": [
+  {
+   "obs_id": "O1",
+   "source_ref": [
+    "S1"
+   ],
+   "topic": "tw_market",
+   "statement": "0050 前日收盤 63.35，20 日報酬 +8.5%，相對 60 日均線 +12.9%",
+   "values": {
+    "close_0050": 63.35,
+    "ret20_pct": 8.48,
+    "vs_ma60_pct": 12.93
+   }
+  },
+  {
+   "obs_id": "O2",
+   "source_ref": [
+    "S1"
+   ],
+   "topic": "tw_market",
+   "statement": "股池 150 檔 60 日報酬中位數 +4.9%",
+   "values": {
+    "universe_mom60_median_pct": 4.94
+   }
+  },
+  {
+   "obs_id": "O3",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2059川湖 四因子合成分數第 90 百分位：營收動能 1.117、60 日報酬 +48.2%、距一年高點第 87 百分位、籌碼分數 58",
+   "values": {
+    "score_pctile": 90.0,
+    "rev3v12": 1.1166,
+    "mom60_pct": 48.18,
+    "near_high_pctile": 87.3,
+    "core5_pctile": 58.3,
+    "close": 3860.0
+   }
+  },
+  {
+   "obs_id": "O4",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2308台達電 四因子合成分數第 97 百分位：營收動能 1.185、60 日報酬 +102.8%、距一年高點第 96 百分位、籌碼分數 52",
+   "values": {
+    "score_pctile": 96.7,
+    "rev3v12": 1.1848,
+    "mom60_pct": 102.83,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 52.0,
+    "close": 1075.0
+   }
+  },
+  {
+   "obs_id": "O5",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2317鴻海 四因子合成分數第 85 百分位：營收動能 1.079、60 日報酬 +45.8%、距一年高點第 96 百分位、籌碼分數 39",
+   "values": {
+    "score_pctile": 84.7,
+    "rev3v12": 1.0787,
+    "mom60_pct": 45.77,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 39.5,
+    "close": 250.0
+   }
+  },
+  {
+   "obs_id": "O6",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2408南亞科 四因子合成分數第 99 百分位：營收動能 1.744、60 日報酬 +189.5%、距一年高點第 96 百分位、籌碼分數 44",
+   "values": {
+    "score_pctile": 98.7,
+    "rev3v12": 1.7441,
+    "mom60_pct": 189.53,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 43.7,
+    "close": 130.0
+   }
+  },
+  {
+   "obs_id": "O7",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2449京元電子 四因子合成分數第 98 百分位：營收動能 1.152、60 日報酬 +64.6%、距一年高點第 96 百分位、籌碼分數 70",
+   "values": {
+    "score_pctile": 98.0,
+    "rev3v12": 1.1518,
+    "mom60_pct": 64.63,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 69.9,
+    "close": 188.5
+   }
+  },
+  {
+   "obs_id": "O8",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2880華南金 四因子合成分數第 80 百分位：營收動能 1.164、60 日報酬 +2.6%、距一年高點第 89 百分位、籌碼分數 51",
+   "values": {
+    "score_pctile": 80.0,
+    "rev3v12": 1.164,
+    "mom60_pct": 2.61,
+    "near_high_pctile": 88.7,
+    "core5_pctile": 51.5,
+    "close": 29.45
+   }
+  },
+  {
+   "obs_id": "O9",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2881富邦金 四因子合成分數第 88 百分位：營收動能 1.462、60 日報酬 +10.0%、距一年高點第 82 百分位、籌碼分數 54",
+   "values": {
+    "score_pctile": 88.0,
+    "rev3v12": 1.4617,
+    "mom60_pct": 10.05,
+    "near_high_pctile": 82.0,
+    "core5_pctile": 53.5,
+    "close": 90.9
+   }
+  },
+  {
+   "obs_id": "O10",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2885元大金 四因子合成分數第 81 百分位：營收動能 1.156、60 日報酬 +8.4%、距一年高點第 66 百分位、籌碼分數 72",
+   "values": {
+    "score_pctile": 81.3,
+    "rev3v12": 1.156,
+    "mom60_pct": 8.36,
+    "near_high_pctile": 66.0,
+    "core5_pctile": 71.9,
+    "close": 34.35
+   }
+  },
+  {
+   "obs_id": "O11",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "2887台新新光金 四因子合成分數第 91 百分位：營收動能 1.640、60 日報酬 +15.9%、距一年高點第 81 百分位、籌碼分數 63",
+   "values": {
+    "score_pctile": 91.3,
+    "rev3v12": 1.6395,
+    "mom60_pct": 15.85,
+    "near_high_pctile": 81.3,
+    "core5_pctile": 62.8,
+    "close": 19.0
+   }
+  },
+  {
+   "obs_id": "O12",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3017奇鋐 四因子合成分數第 100 百分位：營收動能 1.381、60 日報酬 +49.1%、距一年高點第 96 百分位、籌碼分數 76",
+   "values": {
+    "score_pctile": 100.0,
+    "rev3v12": 1.3811,
+    "mom60_pct": 49.08,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 76.3,
+    "close": 1300.0
+   }
+  },
+  {
+   "obs_id": "O13",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3231緯創 四因子合成分數第 92 百分位：營收動能 1.288、60 日報酬 +22.8%、距一年高點第 77 百分位、籌碼分數 67",
+   "values": {
+    "score_pctile": 92.0,
+    "rev3v12": 1.2884,
+    "mom60_pct": 22.82,
+    "near_high_pctile": 76.7,
+    "core5_pctile": 67.4,
+    "close": 148.0
+   }
+  },
+  {
+   "obs_id": "O14",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3260威剛 四因子合成分數第 93 百分位：營收動能 1.234、60 日報酬 +108.2%、距一年高點第 73 百分位、籌碼分數 53",
+   "values": {
+    "score_pctile": 92.7,
+    "rev3v12": 1.234,
+    "mom60_pct": 108.15,
+    "near_high_pctile": 73.3,
+    "core5_pctile": 52.8,
+    "close": 191.5
+   }
+  },
+  {
+   "obs_id": "O15",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3324雙鴻 四因子合成分數第 95 百分位：營收動能 1.203、60 日報酬 +61.7%、距一年高點第 96 百分位、籌碼分數 44",
+   "values": {
+    "score_pctile": 95.3,
+    "rev3v12": 1.2028,
+    "mom60_pct": 61.74,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 44.3,
+    "close": 1040.0
+   }
+  },
+  {
+   "obs_id": "O16",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3443創意 四因子合成分數第 85 百分位：營收動能 1.241、60 日報酬 +23.3%、距一年高點第 57 百分位、籌碼分數 61",
+   "values": {
+    "score_pctile": 85.3,
+    "rev3v12": 1.2409,
+    "mom60_pct": 23.33,
+    "near_high_pctile": 56.7,
+    "core5_pctile": 60.7,
+    "close": 1480.0
+   }
+  },
+  {
+   "obs_id": "O17",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3665貿聯-KY 四因子合成分數第 96 百分位：營收動能 1.124、60 日報酬 +64.6%、距一年高點第 96 百分位、籌碼分數 66",
+   "values": {
+    "score_pctile": 96.0,
+    "rev3v12": 1.1237,
+    "mom60_pct": 64.58,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 65.8,
+    "close": 1445.0
+   }
+  },
+  {
+   "obs_id": "O18",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "3711日月光投控 四因子合成分數第 89 百分位：營收動能 1.071、60 日報酬 +33.6%、距一年高點第 96 百分位、籌碼分數 63",
+   "values": {
+    "score_pctile": 89.3,
+    "rev3v12": 1.0707,
+    "mom60_pct": 33.55,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 62.9,
+    "close": 203.0
+   }
+  },
+  {
+   "obs_id": "O19",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "4772台特化 四因子合成分數第 89 百分位：營收動能 1.857、60 日報酬 +48.6%、距一年高點第 75 百分位、籌碼分數 36",
+   "values": {
+    "score_pctile": 88.7,
+    "rev3v12": 1.8574,
+    "mom60_pct": 48.62,
+    "near_high_pctile": 75.3,
+    "core5_pctile": 35.9,
+    "close": 324.0
+   }
+  },
+  {
+   "obs_id": "O20",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "6223旺矽 四因子合成分數第 93 百分位：營收動能 1.089、60 日報酬 +99.0%、距一年高點第 96 百分位、籌碼分數 58",
+   "values": {
+    "score_pctile": 93.3,
+    "rev3v12": 1.0891,
+    "mom60_pct": 99.01,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 58.5,
+    "close": 2010.0
+   }
+  },
+  {
+   "obs_id": "O21",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "6239力成 四因子合成分數第 95 百分位：營收動能 1.131、60 日報酬 +27.0%、距一年高點第 96 百分位、籌碼分數 71",
+   "values": {
+    "score_pctile": 94.7,
+    "rev3v12": 1.131,
+    "mom60_pct": 26.98,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 71.5,
+    "close": 176.5
+   }
+  },
+  {
+   "obs_id": "O22",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "6669緯穎 四因子合成分數第 99 百分位：營收動能 1.379、60 日報酬 +54.2%、距一年高點第 91 百分位、籌碼分數 69",
+   "values": {
+    "score_pctile": 99.3,
+    "rev3v12": 1.3792,
+    "mom60_pct": 54.15,
+    "near_high_pctile": 91.3,
+    "core5_pctile": 69.2,
+    "close": 4085.0
+   }
+  },
+  {
+   "obs_id": "O23",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "8046南電 四因子合成分數第 94 百分位：營收動能 1.190、60 日報酬 +53.3%、距一年高點第 87 百分位、籌碼分數 56",
+   "values": {
+    "score_pctile": 94.0,
+    "rev3v12": 1.1896,
+    "mom60_pct": 53.33,
+    "near_high_pctile": 86.7,
+    "core5_pctile": 55.8,
+    "close": 276.0
+   }
+  },
+  {
+   "obs_id": "O24",
+   "source_ref": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "topic": "stock_factor",
+   "statement": "8299群聯 四因子合成分數第 97 百分位：營收動能 1.162、60 日報酬 +91.2%、距一年高點第 96 百分位、籌碼分數 60",
+   "values": {
+    "score_pctile": 97.3,
+    "rev3v12": 1.1619,
+    "mom60_pct": 91.23,
+    "near_high_pctile": 96.0,
+    "core5_pctile": 59.5,
+    "close": 1025.0
+   }
+  }
+ ],
+ "market_view": {
+  "basis_refs": [
+   "O1",
+   "O2"
+  ],
+  "regime": "risk_on",
+  "stance": "neutral",
+  "logic": "0050 相對 60 日均線 +12.9%、20 日 +8.5%，研判 risk_on。本 ETF 不做擇時，曝險由選股與持股規則決定；今日委託以前日收盤估算淨賣 1.6% 淨值，故淨曝險意圖為 hold。",
+  "posture": {
+   "net_exposure_intent": "hold",
+   "target_cash_pct_range": [
+    0.043,
+    0.103
+   ]
+  },
+  "counter_evidence": "若 0050 跌破 60 日均線且 20 日報酬轉負，視為 risk_off（本策略仍不擇時，僅記錄）"
+ },
+ "inferences": [
+  {
+   "inf_id": "I1",
+   "premise_refs": [
+    "O3"
+   ],
+   "logic": "合成分數第 90 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I2",
+   "premise_refs": [
+    "O4"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 97 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I3",
+   "premise_refs": [
+    "O5"
+   ],
+   "logic": "合成分數第 85 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I4",
+   "premise_refs": [
+    "O6"
+   ],
+   "logic": "目前權重 10.4% 已高於目標 9.5%（內部上限 9.5%、官方 10%），減碼回目標以免加碼日超限。營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 99 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I5",
+   "premise_refs": [
+    "O7"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 98 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I6",
+   "premise_refs": [
+    "O8"
+   ],
+   "logic": "合成分數第 80 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I7",
+   "premise_refs": [
+    "O9"
+   ],
+   "logic": "合成分數第 88 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I8",
+   "premise_refs": [
+    "O10"
+   ],
+   "logic": "合成分數第 81 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I9",
+   "premise_refs": [
+    "O11"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 91 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I10",
+   "premise_refs": [
+    "O12"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 100 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I11",
+   "premise_refs": [
+    "O13"
+   ],
+   "logic": "合成分數第 92 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I12",
+   "premise_refs": [
+    "O14"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 93 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I13",
+   "premise_refs": [
+    "O15"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 95 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I14",
+   "premise_refs": [
+    "O16"
+   ],
+   "logic": "合成分數第 85 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I15",
+   "premise_refs": [
+    "O17"
+   ],
+   "logic": "合成分數第 96 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I16",
+   "premise_refs": [
+    "O18"
+   ],
+   "logic": "合成分數第 89 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I17",
+   "premise_refs": [
+    "O19"
+   ],
+   "logic": "合成分數第 89 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I18",
+   "premise_refs": [
+    "O20"
+   ],
+   "logic": "合成分數第 93 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I19",
+   "premise_refs": [
+    "O21"
+   ],
+   "logic": "合成分數第 95 百分位，排序次於核心 10 檔，以剩餘資金小幅持有。",
+   "counter_evidence": null,
+   "conclusion": "小幅持有"
+  },
+  {
+   "inf_id": "I20",
+   "premise_refs": [
+    "O22"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 99 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I21",
+   "premise_refs": [
+    "O23"
+   ],
+   "logic": "營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 94 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  },
+  {
+   "inf_id": "I22",
+   "premise_refs": [
+    "O24"
+   ],
+   "logic": "目前權重 10.1% 已高於目標 9.5%（內部上限 9.5%、官方 10%），減碼回目標以免加碼日超限。營收動能、股價動能、貼近一年高點與籌碼四項等權合成分數居第 97 百分位，屬「營收成長獲股價確認」的主題核心持股；依合成分數取前 10 檔，每檔約 9.5%。",
+   "counter_evidence": "財報若不如營收所示，股價可能回吐",
+   "conclusion": "列為核心持股，目標約 9.5%"
+  }
+ ],
+ "decisions": [
+  {
+   "decision_id": "D1",
+   "ticker": "2408",
+   "action": "TRIM",
+   "target_weight": 0.095048,
+   "inference_refs": [
+    "I4"
+   ],
+   "risk_check": "目標權重 9.5%，低於個股上限 10%（以前日收盤與前日淨值規劃）"
+  },
+  {
+   "decision_id": "D2",
+   "ticker": "3017",
+   "action": "TRIM",
+   "target_weight": 0.094985,
+   "inference_refs": [
+    "I10"
+   ],
+   "risk_check": "目標權重 9.5%，低於個股上限 10%（以前日收盤與前日淨值規劃）"
+  },
+  {
+   "decision_id": "D3",
+   "ticker": "8299",
+   "action": "TRIM",
+   "target_weight": 0.094997,
+   "inference_refs": [
+    "I22"
+   ],
+   "risk_check": "目標權重 9.5%，低於個股上限 10%（以前日收盤與前日淨值規劃）"
+  }
+ ],
+ "no_trade_decisions": [
+  {
+   "ticker": "2059",
+   "reason_refs": [
+    "I1"
+   ],
+   "reason": "目前權重 0.4%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2308",
+   "reason_refs": [
+    "I2"
+   ],
+   "reason": "目前權重 9.3%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2317",
+   "reason_refs": [
+    "I3"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2449",
+   "reason_refs": [
+    "I5"
+   ],
+   "reason": "目前權重 9.4%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2880",
+   "reason_refs": [
+    "I6"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2881",
+   "reason_refs": [
+    "I7"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2885",
+   "reason_refs": [
+    "I8"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "2887",
+   "reason_refs": [
+    "I9"
+   ],
+   "reason": "目前權重 8.5%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3231",
+   "reason_refs": [
+    "I11"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3260",
+   "reason_refs": [
+    "I12"
+   ],
+   "reason": "目前權重 8.9%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3324",
+   "reason_refs": [
+    "I13"
+   ],
+   "reason": "目前權重 9.0%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3443",
+   "reason_refs": [
+    "I14"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3665",
+   "reason_refs": [
+    "I15"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "3711",
+   "reason_refs": [
+    "I16"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "4772",
+   "reason_refs": [
+    "I17"
+   ],
+   "reason": "目前權重 0.1%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "6223",
+   "reason_refs": [
+    "I18"
+   ],
+   "reason": "目前權重 0.2%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "6239",
+   "reason_refs": [
+    "I19"
+   ],
+   "reason": "目前權重 0.2%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "6669",
+   "reason_refs": [
+    "I20"
+   ],
+   "reason": "目前權重 8.4%，非調整日或仍在持有名單內，維持不動"
+  },
+  {
+   "ticker": "8046",
+   "reason_refs": [
+    "I21"
+   ],
+   "reason": "目前權重 8.8%，非調整日或仍在持有名單內，維持不動"
+  }
+ ],
+ "orders": [
+  {
+   "ticker": "2408",
+   "side": "SELL",
+   "shares": 67000,
+   "decision_ref": "D1",
+   "derivation_detail": "floor(0.095048×1,019,638,783/130/1000)×1000 = 745,000；現持 812,000 → SELL 67,000"
+  },
+  {
+   "ticker": "3017",
+   "side": "SELL",
+   "shares": 1000,
+   "decision_ref": "D2",
+   "derivation_detail": "floor(0.094985×1,019,638,783/1300/1000)×1000 = 74,000；現持 75,000 → SELL 1,000"
+  },
+  {
+   "ticker": "8299",
+   "side": "SELL",
+   "shares": 6000,
+   "decision_ref": "D3",
+   "derivation_detail": "floor(0.094997×1,019,638,783/1025/1000)×1000 = 94,000；現持 100,000 → SELL 6,000"
+  }
+ ],
+ "agent_metadata": {
+  "model_provider": "other",
+  "model_version": "rule-template-v1",
+  "run_started_at": "2025-10-28T19:45:00+08:00",
+  "run_completed_at": "2025-10-28T19:53:00+08:00",
+  "code_version": "sha256:1fa55dbcfa85"
+ }
+}

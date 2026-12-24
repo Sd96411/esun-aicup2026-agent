@@ -1,0 +1,24 @@
+# secrets
+.env
+
+# licensed / organizer data (never commit)
+data/
+dataset_csv/
+ops/datapack/
+ops/dplan/
+ops/dplan_superseded/
+ops/archive/
+ops/ledger.json
+ops/live_state.json
+backtest/cache/
+backtest/results/
+backtest/logs/
+backtest/dryrun/
+*.pkl
+*.parquet
+
+# runtime
+*.log
+__pycache__/
+*.pyc
+.venv/
